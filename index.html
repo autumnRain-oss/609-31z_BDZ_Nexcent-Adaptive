@@ -19,17 +19,23 @@
         <a class="header__logo" href="#">
             <img alt="Nexcent" class="header__logo-image" src="assets/Logo.svg">
         </a>
-        <nav class="header__nav">
-            <a class="header__link" href="#">Home</a>
-            <a class="header__link" href="#">Service</a>
-            <a class="header__link" href="#">Feature</a>
-            <a class="header__link" href="#">Product</a>
-            <a class="header__link" href="#">Testimonial</a>
-            <a class="header__link" href="#">FAQ</a>
-        </nav>
-        <div class="header__actions">
-            <button class="button button_theme_light" type="button">Login</button>
-            <button class="button button_theme_primary" type="button">Sign up</button>
+        <input class="header__toggle" id="menu-toggle" type="checkbox">
+        <label aria-label="Menu" class="header__burger" for="menu-toggle">
+            <span></span>
+        </label>
+        <div class="header__menu">
+            <nav class="header__nav">
+                <a class="header__link" href="#">Home</a>
+                <a class="header__link" href="#">Service</a>
+                <a class="header__link" href="#">Feature</a>
+                <a class="header__link" href="#">Product</a>
+                <a class="header__link" href="#">Testimonial</a>
+                <a class="header__link" href="#">FAQ</a>
+            </nav>
+            <div class="header__actions">
+                <button class="button button_theme_light" type="button">Login</button>
+                <button class="button button_theme_primary" type="button">Sign up</button>
+            </div>
         </div>
     </div>
 </header>
@@ -107,6 +113,7 @@
         <div class="footer__logo">
             <img alt="Nexcent logo" class="footer__logo-image" src="assets/Logo-w.svg">
         </div>
+
         <div class="footer__company footer__items">
             <p>Company</p>
             <ul class="company__list footer__list">
@@ -125,31 +132,32 @@
                 <li class="support__item footer__item"><a href="">Privacy policy</a></li>
             </ul>
         </div>
+
         <div class="footer__social footer__items">
             <p>Stay up to date</p>
             <label class="footer__input">
-                <input class="email-subscription" type="email" placeholder="Your email address">
-                <img alt="Send" src="assets/icons/send.svg" class="footer__input__icon">
+                <input class="email-subscription" placeholder="Your email address" type="email">
+                <img alt="Send" class="footer__input__icon" src="assets/icons/send.svg">
             </label>
             <ul class="social__list footer__list">
                 <li class="social__item footer__item">
                     <a class="social__link" href="https://www.pinterest.com/" rel="noopener noreferrer" target="_blank">
-                        <img class="social__icon" alt="Pinterest" src="assets/icons/social/Pintrst.svg">
+                        <img alt="Pinterest" class="social__icon" src="assets/icons/social/Pintrst.svg">
                     </a>
                 </li>
                 <li class="social__item footer__item">
                     <a class="social__link" href="https://www.dribbble.com/" rel="noopener noreferrer" target="_blank">
-                        <img class="social__icon" alt="Dribbble" src="assets/icons/social/Dribbble.svg">
+                        <img alt="Dribbble" class="social__icon" src="assets/icons/social/Dribbble.svg">
                     </a>
                 </li>
                 <li class="social__item footer__item">
                     <a class="social__link" href="https://www.skype.com/" rel="noopener noreferrer" target="_blank">
-                        <img class="social__icon" alt="Skype" src="assets/icons/social/Skype.svg">
+                        <img alt="Skype" class="social__icon" src="assets/icons/social/Skype.svg">
                     </a>
                 </li>
                 <li class="social__item footer__item">
                     <a class="social__link" href="https://www.youtube.com/" rel="noopener noreferrer" target="_blank">
-                        <img class="social__icon" alt="YouTube" src="assets/icons/social/Youtube.svg">
+                        <img alt="YouTube" class="social__icon" src="assets/icons/social/Youtube.svg">
                     </a>
                 </li>
             </ul>
