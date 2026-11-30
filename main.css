@@ -59,7 +59,8 @@ a {
     cursor: pointer;
     font-family: inherit;
     border-radius: 6px;
-    padding: 1rem;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
 }
 
 .button_theme_light {
@@ -144,7 +145,7 @@ a {
 .hero__text {
     margin-top: 1rem;
     width: 80%;
-    font-weight: var(--medium);
+    font-weight: var(--regular);
     font-size: 16px;
     color: var(--neutral-gray);
 }
@@ -537,10 +538,12 @@ a {
     .clients__list {
         gap: 3rem
     }
+
     .hero__inner {
         padding: 5rem 0;
 
     }
+
     .hero__title {
         font-size: 2rem;
     }
