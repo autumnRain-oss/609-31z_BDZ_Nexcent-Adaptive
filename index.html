@@ -135,10 +135,15 @@
 
         <div class="footer__social footer__items">
             <p>Stay up to date</p>
-            <label class="footer__input">
-                <input class="email-subscription" placeholder="Your email address" type="email">
-                <img alt="Send" class="footer__input__icon" src="assets/icons/send.svg">
-            </label>
+            <form class="footer__input">
+                <label>
+                    <input class="email-subscription" name="email" placeholder="Your email address" required
+                           type="email">
+                </label>
+                <button aria-label="Send" class="footer__input__btn" type="submit">
+                    <img alt="" class="footer__input__icon" src="assets/icons/send.svg">
+                </button>
+            </form>
             <ul class="social__list footer__list">
                 <li class="social__item footer__item">
                     <a class="social__link" href="https://www.pinterest.com/" rel="noopener noreferrer" target="_blank">
