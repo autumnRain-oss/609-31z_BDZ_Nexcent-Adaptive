@@ -133,7 +133,7 @@ a {
 
 .hero__title {
     font-weight: var(--semibold);
-    font-size: 64px;
+    font-size: 4rem;
     color: var(--neutral-d-gray);
 }
 
@@ -541,5 +541,12 @@ a {
 
     .clients__list {
         gap: 3rem
+    }
+    .hero__inner {
+        padding: 5rem 0;
+
+    }
+    .hero__title {
+        font-size: 2rem;
     }
 }
