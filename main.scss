@@ -406,6 +406,19 @@ a {
     padding: 1rem 0;
   }
 
+  .header {
+    position: relative;
+    z-index: 10;
+  }
+
+  .header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 15;
+    background-color: #fff;
+  }
+
   .header__logo {
     left: 1px;
     position: relative;
