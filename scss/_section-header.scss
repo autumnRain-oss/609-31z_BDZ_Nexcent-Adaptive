@@ -1,0 +1,15 @@
+.section-header {
+  text-align: center;
+
+  &__title {
+    color: var(--neutral-d-gray);
+    font-weight: var(--semibold);
+    font-size: 36px;
+  }
+
+  &__text {
+    margin-top: 0.8rem;
+    color: var(--neutral-gray);
+    font-weight: var(--regular);
+  }
+}

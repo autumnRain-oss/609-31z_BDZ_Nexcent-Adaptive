@@ -1,0 +1,25 @@
+.button {
+  border: none;
+  outline: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+  border-radius: 6px;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+
+  &_theme_light {
+    background-color: var(--neutral-silver);
+    color: var(--primary);
+  }
+
+  &_theme_primary {
+    background-color: var(--primary);
+    color: var(--white);
+  }
+
+  &_wide {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
