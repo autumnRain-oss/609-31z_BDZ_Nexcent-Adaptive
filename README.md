@@ -1,1 +1,1 @@
-<img width="855" height="1081" alt="image" src="https://github.com/user-attachments/assets/11db1113-69d6-4e50-a19f-e7b65ecb185c" />
+<img width="1440" height="1875" alt="Landing Page (1)" src="https://github.com/user-attachments/assets/e66be54d-b4f8-45e7-82ed-0c7696ae1a68" />
